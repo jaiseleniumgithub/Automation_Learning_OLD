@@ -1,0 +1,8 @@
+﻿.metadata/
+.vscode/
+target/
+bin/
+*.class
+*.jar
+*.log
+.DS_Store
